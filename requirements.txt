@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+scikit-learn
+pandas
+matplotlib
+tensorflow
+pydantic
+numpy
